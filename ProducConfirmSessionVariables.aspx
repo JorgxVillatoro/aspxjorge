@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="ProductConfirmSessionVariables.aspx.cs" Inherits="Bran_AspConsola.ProductConfirmSessionVariables" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="ProducConfirmSessionVariables.aspx.cs" Inherits="Bran_AspConsola.ProductConfirmSessionVariables" %>
 
 <!DOCTYPE html>
 

@@ -1,4 +1,4 @@
-﻿﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="ProductConfirmQueryString.aspx.cs" Inherits="Bran_AspConsola.ProductConfirmQueryStrings" %>
+﻿﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="ProductConfirmQueryString.aspx.cs" Inherits="ASPCONSOLJORGE.ProductConfirmQueryStrings" %>
 
 <!DOCTYPE html>
 

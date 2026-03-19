@@ -5,7 +5,7 @@ using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 
-namespace Bran_AspConsola
+namespace ASPCONSOLJORGE
 {
     public partial class ProductConfirmSessionVariables : System.Web.UI.Page
     {

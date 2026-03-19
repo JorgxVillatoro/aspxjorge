@@ -1,4 +1,4 @@
-﻿﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Array.aspx.cs" Inherits="Bran_AspConsola.Array" %>
+﻿﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Array.aspx.cs" Inherits="ASPCONSOLJORGE.Array" %>
 
 <!DOCTYPE html>
 

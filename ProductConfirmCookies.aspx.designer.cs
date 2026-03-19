@@ -7,7 +7,7 @@
 // </generado automáticamente>
 //------------------------------------------------------------------------------
 
-namespace Bran_AspConsola
+namespace ASPCONSOLJORGE
 {
 
 

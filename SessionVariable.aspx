@@ -1,4 +1,4 @@
-﻿﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="SessionVariable.aspx.cs" Inherits="Bran_AspConsola.SessionVariable" %>
+﻿﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="SessionVariable.aspx.cs" Inherits="ASPCONSOLJORGE.SessionVariable" %>
 
 <!DOCTYPE html>
 

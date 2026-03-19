@@ -1,4 +1,4 @@
-﻿﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="QueryString.aspx.cs" Inherits="Bran_AspConsola.QueryString" %>
+﻿﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="QueryString.aspx.cs" Inherits="ASPCONSOLJORGE.QueryString" %>
 
 <!DOCTYPE html>
 

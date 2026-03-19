@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="ProductConfirmCookies.aspx.cs" Inherits="Bran_AspConsola.ProductConfirmCookies" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="ProductConfirmCookies.aspx.cs" Inherits="ASPCONSOLJORGE.ProductConfirmCookies" %>
 
 <!DOCTYPE html>
 
